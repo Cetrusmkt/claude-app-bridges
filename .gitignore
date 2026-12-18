@@ -1,0 +1,12 @@
+node_modules/
+test/out/
+dist/
+*.log
+.DS_Store
+.tools/
+logs/
+__pycache__/
+*.pyc
+
+# documentos internos (levantamento de uso, nomes de projetos): ficam só nesta máquina
+docs/interno/

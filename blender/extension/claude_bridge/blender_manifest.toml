@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "claude_bridge"
+version = "0.1.0"
+name = "Claude Bridge"
+tagline = "Local bridge between Claude Code and Blender"
+maintainer = "Sanar / Cetrus audiovisual"
+type = "add-on"
+license = ["SPDX:GPL-3.0-or-later"]
+blender_version_min = "4.2.0"
+tags = ["Development", "System"]
+
+[permissions]
+network = "Connects only to the local Claude bridge server on 127.0.0.1"
+files = "Saves, opens and renders files requested by the local bridge"

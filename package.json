@@ -1,0 +1,22 @@
+{
+  "name": "claude-app-bridges",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pontes locais MCP entre o Claude Code e After Effects, Blender e Cinema 4D",
+  "type": "module",
+  "scripts": {
+    "ae": "node ae/server.mjs",
+    "blender": "node blender/server.mjs",
+    "test:ae": "node test/ae_e2e.mjs",
+    "test:blender": "node test/blender_e2e.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ws": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "license": "MIT"
+}
